@@ -11,6 +11,7 @@ class RoleEnum(UserEnum):
     USER = 1
     STAFF = 2
     ADMIN = 3
+    TRAINER = 4
 
 
 class Base(db.Model):
@@ -332,6 +333,6 @@ if __name__ == "__main__":
                 db.session.add(exercise)
 
         db.session.commit()
-if __name__ == "__main__":
-    with app.app_context():
-        db.create_all()
+# if __name__ == "__main__":
+#     with app.app_context():
+#         db.create_all()
